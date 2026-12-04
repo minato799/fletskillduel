@@ -4,6 +4,20 @@ import socket
 import threading
 import time
 import flet as ft
+
+# ==========================================
+# Flet 1.0+ 兼容补丁：修复 border.all 被移除的问题
+# ==========================================
+if not hasattr(ft.border, 'all'):
+    def _border_all(width, color):
+        return ft.Border(
+            top=ft.BorderSide(width, color),
+            right=ft.BorderSide(width, color),
+            bottom=ft.BorderSide(width, color),
+            left=ft.BorderSide(width, color)
+        )
+    ft.border.all = _border_all
+# ==========================================
 ft.ElevatedButton = ft.Button
 
 # ==================== 常量与配置 ====================
