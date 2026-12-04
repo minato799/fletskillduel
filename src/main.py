@@ -240,7 +240,7 @@ class GameState:
         p = self.active_player
         self.players[p]["new_flags"] = [False] * len(self.players[p]["skills"])
         self.players[p]["mp"] = min(MAX_MP, self.players[p]["mp"] + 1)
-        self.turns_played++;
+        self.turns_played += 1
         if self.players[0]["hp"] <= 0 or self.players[1]["hp"] <= 0 or self.turns_played >= MAX_ROUNDS * 2:
             self.phase = "ended"
             return
