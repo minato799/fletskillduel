@@ -4,6 +4,7 @@ import socket
 import threading
 import time
 import flet as ft
+ft.ElevatedButton = ft.Button
 
 # ==================== 常量与配置 ====================
 DEFAULT_PORT = 5555
