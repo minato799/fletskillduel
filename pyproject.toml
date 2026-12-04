@@ -1,0 +1,10 @@
+[project]
+name = "randomskillduel"
+version = "0.1.0"
+description = "Random Skill Duel"
+requires-python = ">=3.10"
+dependencies = ["flet"]
+
+[tool.flet]
+org = "com.example"
+product = "RandomSkillDuel"
