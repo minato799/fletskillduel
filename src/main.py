@@ -696,4 +696,4 @@ def main(page: ft.Page):
 
     render_menu()
 
-ft.app(main)
+ft.run(main)
