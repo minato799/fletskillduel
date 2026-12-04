@@ -32,7 +32,7 @@ jobs:
         run: pip install --upgrade flet
 
       - name: Build APK
-        run: flet build apk --yes
+        run: flet build apk --module-name src.main --yes
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
